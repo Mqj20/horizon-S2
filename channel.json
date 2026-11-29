@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "groups": [
+    {
+      "id": "bein",
+      "name": "beIN Sports",
+      "logo": "https://example.com/logos/bein.png",
+      "order": 1,
+      "type": "live",
+      "channels": [
+        {
+          "id": "bein1",
+          "name": "beIN SPORTS 1",
+          "logo": "https://example.com/logos/bein1.png",
+          "streams": [
+            { "quality": "4K",  "url": "https://example.com/bein1/4k.m3u8",  "format": "hls" },
+            { "quality": "FHD", "url": "https://example.com/bein1/fhd.m3u8", "format": "hls" },
+            { "quality": "HD",  "url": "https://example.com/bein1/hd.m3u8",  "format": "hls" }
+          ],
+          "headers": { "Referer": "https://example.com/" }
+        }
+      ]
+    },
+    {
+      "id": "movies-action",
+      "name": "أفلام أكشن",
+      "logo": "https://example.com/logos/action.png",
+      "order": 20,
+      "type": "movies",
+      "items": [
+        {
+          "id": "m-603692",
+          "tmdbId": 603692,
+          "title": "John Wick: Chapter 4",
+          "streams": [ { "quality": "1080p", "url": "https://example.com/movies/jw4.mkv", "format": "progressive" } ]
+        }
+      ]
+    },
+    {
+      "id": "series-drama",
+      "name": "مسلسلات دراما",
+      "logo": "https://example.com/logos/drama.png",
+      "order": 30,
+      "type": "series",
+      "items": [
+        {
+          "id": "s-1399",
+          "tmdbId": 1399,
+          "title": "Example Series",
+          "seasons": [
+            { "number": 1, "episodes": [
+              { "number": 1, "streams": [ { "quality": "720p", "url": "https://example.com/s1/e1.m3u8", "format": "hls" } ] }
+            ] }
+          ]
+        }
+      ]
+    }
+  ]
+}
