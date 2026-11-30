@@ -18,10 +18,255 @@
   },
   "channels": [
     {
-      "id": "bein-sports",
-      "name": "قنوات beIN SPORTS",
+      "id": "alwan-live",
+      "name": "Live",
       "featured": true,
       "order": 1,
+      "channels": [
+        {
+          "name": "LIVE 1",
+          "streams": {
+            "السيرفر الأساسي": "https://www.youtube.com/embed/JZfX6-a5jqU?autoplay=1&mute=1&playsinline=1"
+          }
+        },
+        {
+          "name": "LIVE 2",
+          "streams": {
+            "السيرفر الأساسي": "https://www.youtube.com/embed/H-poQrjVli4?autoplay=1&mute=1&playsinline=1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alwan-alwan-sports",
+      "name": "Alwan Sports",
+      "featured": false,
+      "order": 2,
+      "channels": [
+        {
+          "name": "ALWAN SPORT 1",
+          "streams": {
+            "السيرفر الأساسي": "https://tessss.yusf-dara1000.workers.dev/bein1.m3u8",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 2": "https://183.giatvcdn.com/giatv/giatv-yusfstorea2/yusfstorea2/chunks.m3u8",
+            "سيرفر إضافي 3": "https://183.bozztv.com/giatv/giatv-avasoport/avasoport/playlist.m3u8",
+            "سيرفر إضافي 4": "https://lbgo.bozztv.com/ssh101/ssh101/yusfstorenrtspo/chunks.m3u8?lb_backend_hint=6"
+          }
+        },
+        {
+          "name": "ALWAN SPORT 2",
+          "streams": {
+            "السيرفر الأساسي": "https://lbgo.bozztv.com/ssh101/ssh101/yusfdara1371523/chunks.m3u8",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 2": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+            "سيرفر إضافي 3": "https://lbgo.bozztv.com/ssh101/ssh101/avasport123/chunks.m3u8",
+            "سيرفر إضافي 4": "https://ameditv.ai.studio/api/proxy?url=https://blcco.linkip.org/live/3460_.m3u8",
+            "سيرفر إضافي 5": "https://lbgo.bozztv.com/ssh101/ssh101/alwan6websitealwanlive6/chunks.m3u8"
+          }
+        },
+        {
+          "name": "ALWAN SPORT 3",
+          "streams": {
+            "السيرفر الأساسي": "https://lbgo.bozztv.com/ssh101/ssh101/yusfdara1371524/chunks.m3u8",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 2": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+            "سيرفر إضافي 3": "https://lbgo.bozztv.com/ssh101/ssh101/alwan3websitealwanlive2/chunks.m3u8",
+            "سيرفر إضافي 4": "https://lbgo.bozztv.com/ssh101/live/biner-zaxo/playlist.m3u8"
+          }
+        },
+        {
+          "name": "ALWAN SPORT 4",
+          "streams": {
+            "السيرفر الأساسي": "https://lbgo.bozztv.com/ssh101/ssh101/avasport123/chunks.m3u8",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 2": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+            "سيرفر إضافي 3": "https://lbgo.bozztv.com/ssh101/ssh101/alwan4websitealwanlive2/chunks.m3u8",
+            "سيرفر إضافي 4": "https://lbgo.bozztv.com/ssh101/live/biner-zaxo/playlist.m3u8"
+          }
+        },
+        {
+          "name": "ALWAN SPORT 5",
+          "streams": {
+            "السيرفر الأساسي": "https://ancient-brook-4c40.jegr-jafr123.workers.dev/proxy?url=https://prod-fastly-us-west-2.video.pscp.tv/Transcoding/v1/hls/c0SRpXiS7CTLEugVirw4otUVSV_spbkA5-jnYTmpA4sUuTFWYcWwI7jQ5IYhFP5LXKkQ4zasZn74-x8Wv0FZYg/transcode/us-west-2/periscope-replay-direct-prod-us-west-2-public/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsInZlcnNpb24iOiIyIn0.eyJFbmNvZGVyU2V0dGluZyI6ImVuY29kZXJfc2V0dGluZ183MjBwMzBfMTAiLCJIZWlnaHQiOjcyMCwiS2JwcyI6Mjc1MCwiV2lkdGgiOjEyODB9.ldktM4fCFRfkP4ZEBfZPKtlAUNAcTPkoz994YJAzWpE/dynamic_playlist.m3u8?type=live",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 2": "https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8",
+            "سيرفر إضافي 3": "https://lbgo.bozztv.com/ssh101/ssh101/alwan5websitealwanlive5/chunks.m3u8",
+            "سيرفر إضافي 4": "https://lbgo.bozztv.com/ssh101/ssh101/alwan5websitealwanlive2/chunks.m3u8",
+            "سيرفر إضافي 5": "https://lbgo.bozztv.com/ssh101/live/biner-zaxo/playlist.m3u8"
+          }
+        },
+        {
+          "name": "ALWAN SPORT 6",
+          "streams": {
+            "السيرفر الأساسي": "https://ancient-brook-4c40.jegr-jafr123.workers.dev/proxy?url=https://prod-fastly-us-west-2.video.pscp.tv/Transcoding/v1/hls/piCwtvWjqmtjEd1lF4U6kytw9PxvDsP5S4JIDFqzxLIok4YP-abtPQQ-5jFjBjj9ot-_5A8RIJh3asFdP80HjQ/transcode/us-west-2/periscope-replay-direct-prod-us-west-2-public/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsInZlcnNpb24iOiIyIn0.eyJFbmNvZGVyU2V0dGluZyI6ImVuY29kZXJfc2V0dGluZ183MjBwMzBfMTAiLCJIZWlnaHQiOjcyMCwiS2JwcyI6Mjc1MCwiV2lkdGgiOjEyODB9.ldktM4fCFRfkP4ZEBfZPKtlAUNAcTPkoz994YJAzWpE/dynamic_playlist.m3u8?type=live",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 2": "https://nawxxxxxxxxxxxxxxxxxxxx.yusf-dara1000.workers.dev/falcone1/index.m3u8",
+            "سيرفر إضافي 3": "https://lbgo.bozztv.com/ssh101/ssh101/alwan6websitealwanlive6/chunks.m3u8",
+            "سيرفر إضافي 4": "https://hidden-water-bf2b.emana-ahmad11-eeb.workers.dev/playlist.m3u8?url=https://ok.ru/video/17384839782073"
+          }
+        },
+        {
+          "name": "ALWAN SPORT 7",
+          "streams": {
+            "السيرفر الأساسي": "https://maten-tv-proxy.matenarif2.workers.dev/playlist.m3u8?url=https://ok.ru/video/16523148860981",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 2": "https://nawxxxxxxxxxxxxxxxxxxxx.yusf-dara1000.workers.dev/falcone1/index.m3u8"
+          }
+        },
+        {
+          "name": "ALWAN SPORT 8",
+          "streams": {
+            "السيرفر الأساسي": "https://ameditv.ai.studio/api/proxy?url=https://prod-fastly-us-west-2.video.pscp.tv/Transcoding/v1/hls/cZvRNpyhu0XHzkGqKKaJzIqadoXMIDs4usw58wXS90tf1_eUQ9UHD2lb0w4e0oMssvI0QAUSy_mS-GsGyrqlow/transcode/us-west-2/periscope-replay-direct-prod-us-west-2-public/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsInZlcnNpb24iOiIyIn0.eyJFbmNvZGVyU2V0dGluZyI6ImVuY29kZXJfc2V0dGluZ18xMDgwcDMwXzEwIiwiSGVpZ2h0IjoxMDgwLCJLYnBzIjo1NTAwLCJXaWR0aCI6MTkyMH0.OImMZabKYJ0cs9CnIapU-4aBk6KNBiJxi1hh-6l4BZ4/dynamic_delta.m3u8?type=live",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 2": "https://ameditv.ai.studio/api/proxy?url=https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alwan-kurd-sport",
+      "name": "Kurd Sport",
+      "featured": false,
+      "order": 3,
+      "channels": [
+        {
+          "name": "NRT SPORT",
+          "streams": {
+            "السيرفر الأساسي": "https://streams.rooter.gg/hls/db2caa46259e519b3763af9390b2aa0a/hd720.m3u8"
+          }
+        },
+        {
+          "name": "ld sport chaker",
+          "streams": {
+            "السيرفر الأساسي": "https://183.giatvcdn.com/giatv/giatv-yusfstoreldsport2/yusfstoreldsport2/chunks.m3u8"
+          }
+        },
+        {
+          "name": "AVA SPORT",
+          "streams": {
+            "السيرفر الأساسي": "https://183.giatvcdn.com/giatv/giatv-yusfstoreavasport/yusfstoreavasport/chunks.m3u8"
+          }
+        },
+        {
+          "name": "NRT SPORT",
+          "streams": {
+            "السيرفر الأساسي": "https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/chunks.m3u8"
+          }
+        },
+        {
+          "name": "ASO SPORT",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/aso_sport/tracks-v1a1/mono.ts.m3u8"
+          }
+        },
+        {
+          "name": "FALCON EYE 1",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/mono.ts.m3u8"
+          }
+        },
+        {
+          "name": "FALCON EYE 2",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/mono.ts.m3u8"
+          }
+        },
+        {
+          "name": "FALCON EYE 3",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.ts.m3u8",
+            "سيرفر إضافي 1": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alwan-thmanayh",
+      "name": "Thmanayh",
+      "featured": false,
+      "order": 4,
+      "channels": [
+        {
+          "name": "Thamanya 1",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/thamanya/thamanya_1hevc/index.m3u8"
+          }
+        },
+        {
+          "name": "Thamanya 2",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/thamanya/thamanya_2hevc/index.m3u8"
+          }
+        },
+        {
+          "name": "Thamanya 3",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/thamanya/thamanya_3hevc/index.m3u8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "alwan-arab-sport",
+      "name": "Arab Sport",
+      "featured": false,
+      "order": 5,
+      "channels": [
+        {
+          "name": "Iraqia Sport HD",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com//live/ar/iq/unit/iraqia_sport_hd/index.m3u8"
+          }
+        },
+        {
+          "name": "Alkass 1",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/alkass/alkass_1/tracks-v1a1/mono.ts.m3u8"
+          }
+        },
+        {
+          "name": "Alkass 2",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/alkass/alkass_1/tracks-v1a1/mono.ts.m3u8"
+          }
+        },
+        {
+          "name": "Alkass 3",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://hyawq.xyz:80/live/07754787695/1900180077/358220.m3u8"
+          }
+        },
+        {
+          "name": "Abu Dhabi Sports 1 HD",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8"
+          }
+        },
+        {
+          "name": "Abu Dhabi Sports 2 HD",
+          "streams": {
+            "السيرفر الأساسي": "https://still-mouse-4f73.yusf-dara1000.workers.dev/?url=http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_2_hd/tracks-v1a1/mono.ts.m3u8"
+          }
+        },
+        {
+          "name": "ڕاستەوخۆ؛ گازی باکوور- گەرمە بەکۆمێنتاریی ڕاستی میهرەبانی",
+          "streams": {
+            "السيرفر الأساسي": "https://www.youtube.com/embed/6oGg2PgUN6A?autoplay=1&mute=1&playsinline=1"
+          }
+        },
+        {
+          "name": "مباشر: غاز الشمال - الكرمة | دوري نجوم العراق (الجولة 15) | المعلق: عباس الميالي",
+          "streams": {
+            "السيرفر الأساسي": "https://www.youtube.com/embed/9xZyyeh6yk4?autoplay=1&mute=1&playsinline=1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bein-sports",
+      "name": "قنوات beIN SPORTS",
+      "featured": false,
+      "order": 6,
       "channels": [
         {
           "name": "beIN SPORTS 1",
@@ -126,8 +371,8 @@
     {
       "id": "package-2",
       "name": "قنوات الوان",
-      "featured": true,
-      "order": 2,
+      "featured": false,
+      "order": 7,
       "channels": [
         {
           "name": "الوان 1",
@@ -166,8 +411,8 @@
     {
       "id": "package-3",
       "name": "قنوات الفجر",
-      "featured": true,
-      "order": 3,
+      "featured": false,
+      "order": 8,
       "channels": [
         {
           "name": "الفجر  1",
@@ -204,8 +449,8 @@
     {
       "id": "ad-sports",
       "name": "AD SPORTS",
-      "featured": true,
-      "order": 4,
+      "featured": false,
+      "order": 9,
       "channels": [
         {
           "name": "ابو ضبي 1",
@@ -324,7 +569,7 @@
       "id": "package-5",
       "name": "الدوري الايطالي",
       "featured": false,
-      "order": 5,
+      "order": 10,
       "channels": [
         {
           "name": "ستاربلاي 1",
@@ -345,7 +590,7 @@
       "id": "package-6",
       "name": "قنوات شاهد",
       "featured": false,
-      "order": 6,
+      "order": 11,
       "channels": [
         {
           "name": "شاهد 1",
@@ -384,7 +629,7 @@
       "id": "package-7",
       "name": "قنوات الكأس",
       "featured": false,
-      "order": 7,
+      "order": 12,
       "channels": [
         {
           "name": "الكأس 1",
@@ -440,7 +685,7 @@
       "id": "kids",
       "name": "kids",
       "featured": false,
-      "order": 8,
+      "order": 13,
       "channels": [
         {
           "name": "MBC 3",
@@ -520,7 +765,7 @@
       "id": "package-9",
       "name": "الأخبارية",
       "featured": false,
-      "order": 9,
+      "order": 14,
       "channels": [
         {
           "name": "الجزيرة مباشر",
