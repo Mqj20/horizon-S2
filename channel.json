@@ -436,19 +436,5 @@
         }
       ]
     }
-  ],
-  "xtream": {
-    "enabled": true,
-    "url": "http://admagnum.net:80",
-    "username": "94W4R5E",
-    "password": "7996782"
-  },
-  "xtreams": [
-    {
-      "enabled": true,
-      "url": "http://asmr4k.world:8080",
-      "username": "7311109389",
-      "password": "8382009290"
-    }
   ]
 }
